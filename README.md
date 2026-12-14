@@ -6,7 +6,7 @@ Aquest projecte  l'hem creat 4 alumnes de ASIX-Cib
  - Mauro Risso
  - Diego Bejarano
  - Jhon Soldado
- - Tahlyl Rohol
+ - Tahlyl Amin
 
 ## Estructura dels fitxers:
 - /config (Fitxers de configuració del firewall, l'VPN del WireGuard, Servidors Web i BBDD).
